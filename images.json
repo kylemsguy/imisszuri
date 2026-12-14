@@ -1,0 +1,12 @@
+{
+  "live": [
+    "img/live/Cheer.png",
+    "img/live/Pog.png",
+    "img/live/Smug.png"
+  ],
+  "offline": [
+    "img/offline/Bonk.png",
+    "img/offline/Stare.png",
+    "img/offline/UUU.png"
+  ]
+}
